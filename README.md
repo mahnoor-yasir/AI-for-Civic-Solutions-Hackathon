@@ -124,7 +124,7 @@ git clone https://github.com/mahnoor-yasir/AI-for-Civic-Solutions-Hackathon-READ
 **2. Navigate to the project directory**
 
 ```bash
-cd AI-for-Civic-Solutions-Hackathon-README.md
+cd AI-for-Civic-Solutions-Hackathon
 ```
 
 **3. Install dependencies**
