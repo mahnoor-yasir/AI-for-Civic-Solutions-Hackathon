@@ -175,7 +175,7 @@ By combining artificial intelligence with bilingual educational assistance, the 
 BS Computer Science Student | Web Developer | AI Enthusiast
 
 - GitHub: [@mahnoor-yasir](https://github.com/mahnoor-yasir)
-
+- LinkedIn: [@mahnoor-yasir](https://www.linkedin.com/in/mahnoor-yasir/)
 ---
 
 <p align="center">
