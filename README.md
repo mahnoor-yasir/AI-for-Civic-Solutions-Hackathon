@@ -3,7 +3,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Hackathon-AI%20for%20Civic%20Solutions%202026-blue" />
   <img src="https://img.shields.io/badge/Track-Education-green" />
-  <img src="https://img.shields.io/badge/Status-In%20Development-orange" />
+  <img src="https://img.shields.io/badge/Status-Completed-orange" />
   <img src="https://img.shields.io/badge/Platform-Web%20Application-purple" />
 </p>
 
