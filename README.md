@@ -1,4 +1,4 @@
-# TaleemAI — AI-Powered Personalized Learning Assistant
+# TaleemAI AI-Powered Personalized Learning Assistant
 
 <p align="center">
   <img src="https://img.shields.io/badge/Hackathon-AI%20for%20Civic%20Solutions%202026-blue" />
